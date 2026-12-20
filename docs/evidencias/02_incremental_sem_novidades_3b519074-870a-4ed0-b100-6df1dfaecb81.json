@@ -1,0 +1,23 @@
+[
+  {
+    "_ingestion_id": "3b519074-870a-4ed0-b100-6df1dfaecb81",
+    "collection": "comments",
+    "load_type": "incremental",
+    "watermark_inicial": "2017-09-13T00:37:11",
+    "watermark_final": "2017-09-13T00:37:11",
+    "qtd_lida_origem": 0,
+    "qtd_gravada_destino": 0,
+    "start_time": "2026-12-20T18:11:36.040236+00:00",
+    "end_time": "2026-12-20T18:11:36.281026+00:00",
+    "duracao_seg": 0.24079,
+    "status": "SUCCESS",
+    "mensagem_erro": "",
+    "origem_total": 41079,
+    "destino_total": 41079,
+    "nulos_pct": 0.0,
+    "duplicados": 0,
+    "repetidos": 0,
+    "quarentena": 0,
+    "divergencia": 0
+  }
+]
